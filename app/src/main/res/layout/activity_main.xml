@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Bill Estimator"
+            android:textColor="@color/primary_dark"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Instruction: Select month, enter electricity unit between 1 and 1000 kWh, choose rebate percentage, then calculate and save."
+            android:textColor="@color/text_dark"
+            android:textSize="14sp"
+            android:padding="12dp"
+            android:background="@color/white" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Month"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:layout_marginTop="18dp" />
+
+        <Spinner
+            android:id="@+id/monthSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Unit Used (kWh)"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/unitEditText"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Enter 1 - 1000"
+            android:inputType="number"
+            android:padding="10dp"
+            android:background="@android:drawable/edit_text" />
+
+        <TextView
+            android:id="@+id/rebateTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rebate: 0%"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:layout_marginTop="16dp" />
+
+        <SeekBar
+            android:id="@+id/rebateSeekBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="5"
+            android:progress="0" />
+
+        <Button
+            android:id="@+id/calculateButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/primary"
+            android:layout_marginTop="18dp" />
+
+        <TextView
+            android:id="@+id/totalChargesTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Charges: RM 0.00"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"
+            android:paddingTop="18dp" />
+
+        <TextView
+            android:id="@+id/finalCostTextView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Final Cost After Rebate: RM 0.00"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/primary_dark"
+            android:paddingTop="8dp" />
+
+        <Button
+            android:id="@+id/saveButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save to Database"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/primary_dark"
+            android:layout_marginTop="18dp" />
+
+        <Button
+            android:id="@+id/viewListButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Saved Bills"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/primary"
+            android:layout_marginTop="10dp" />
+
+        <Button
+            android:id="@+id/aboutButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About App"
+            android:textColor="@color/text_dark"
+            android:backgroundTint="@color/accent"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+</ScrollView>
